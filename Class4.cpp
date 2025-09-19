@@ -1,20 +1,41 @@
-// Class4.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
 
 #include <iostream>
+using namespace std; 
 
 int main()
+
 {
-    std::cout << "Hello World!\n";
+	
+	int grade; 
+	cout << "Please enter your grade";
+	cin >> grade;
+	
+	if
+		(grade >= 90)
+	{
+		cout << " You got an A \n " << " Awesome job! "; 
+		
+	}
+
+	else if (grade >= 80)
+
+	{
+		cout << "You got a B \n" << " Great job! ";
+	}
+	else if (grade >= 70)
+
+	{
+		cout << "You got a C \n " << "Good job! ";
+	}
+	else if (grade >= 60)
+	{
+		cout << " You got a D \n " << "You're almost there! ";
+	}
+	else if (grade >= 0)
+	{
+		cout << " You got an F \n " << "Try to do better next time. ";
+	}
+
+
 }
 
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
-
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
